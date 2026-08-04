@@ -1,3 +1,1 @@
-# git_test_https
-# git_test_ssh
-# git_test_pull
+在线实训平台环境操作展示.pdf
